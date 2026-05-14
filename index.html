@@ -5,8 +5,8 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta name="description"
-        content="Bharat Bonus Fest - Earn extra cash bonuses on every level of Credit Cards and Loans. Join BankSathi's premier financial festival 2026." />
-    <title>Bharat Bonus Fest Landing Page</title>
+        content="Maha Loan Utsav - Earn extra cash bonus on every level of Loans. Join BankSathi's Maha Loan Utsav 2026." />
+    <title>Maha Loan Utsav</title>
     <link href="./output.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,6 +66,29 @@
         .faq-answer.open {
             max-height: 1000px;
             /* Adjust as needed */
+        }
+
+        /* Large Range Slider Thumb */
+        .slider-thumb-large::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 28px;
+            height: 28px;
+            background: #facc15;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 3px solid #0A0E1A;
+            box-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
+        }
+
+        .slider-thumb-large::-moz-range-thumb {
+            width: 28px;
+            height: 28px;
+            background: #facc15;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 3px solid #0A0E1A;
+            box-shadow: 0 0 10px rgba(250, 204, 21, 0.5);
         }
 
         .rotate-icon {
@@ -324,7 +347,7 @@
                 <div class="bg-white p-1 rounded-lg flex items-center justify-center">
                     <img src="./banksathi_logo.png" alt="Banksathi Logo" class="size-6 object-contain" />
                 </div>
-                <h1 class="text-white text-lg font-extrabold tracking-tight uppercase">Bharat Bonus Fest</h1>
+                <h1 class="text-white text-lg font-extrabold tracking-tight uppercase">Maha Loan Utsav</h1>
             </div>
             <div class="flex items-center">
                 <div id="btn-open-progress"
@@ -342,52 +365,16 @@
             <div
                 class="relative overflow-hidden rounded-2xl bg-slate-900 aspect-[3/2] shadow-xl group border border-accent-gold/20">
                 <div class="absolute inset-0 bg-cover bg-center"
-                    style='background-image: url("./BBF_2026_banner_LP.jpg");'>
+                    style='background-image: url("./Maha_loan_utsav_2026_banner_LP.png");'>
                 </div>
             </div>
         </section>
-        <section class="px-4 mt-2 mb-4 reveal">
-            <div
-                class="relative rounded-2xl p-4 overflow-hidden shadow-2xl skew-x-0 group animate-glow-border bg-white">
-                <!-- Background with Golden gradient -->
-                <div class="absolute inset-0 bg-gradient-to-br from-[#AA8220] via-[#FFD700] to-[#AA8220]"></div>
-
-                <!-- Shimmer Effect -->
-                <div
-                    class="absolute inset-0 -skew-x-12 bg-gradient-to-r from-transparent via-white/70 to-transparent animate-shimmer w-full h-full z-0">
-                </div>
-
-                <!-- Dotted pattern overlay effect (Darker for contrast on gold) -->
-                <div class="absolute inset-2 border-2 border-dashed border-[#0A0E1A]/20 rounded-xl z-0"></div>
-
-                <!-- Pre-tap instruction text -->
-                <div id="tapInstruction"
-                    class="absolute inset-0 flex items-center justify-center z-20 transition-opacity duration-300 pointer-events-none">
-                    <span
-                        class="text-[#3c2f0e] font-black text-xl uppercase tracking-widest animate-pulse-scale drop-shadow-md">
-                        Tap to See Bonus
-                    </span>
-                </div>
-
-                <div id="earnBonusText"
-                    class="relative z-10 flex flex-col items-center justify-center text-center py-1 opacity-0 transition-opacity duration-500">
-                    <!-- Top Text: Earn Bonus -->
-                    <div class="flex items-center gap-2 mb-1">
-                        <span class="text-[#0A0E1A] text-[10px]">★</span>
-                        <h3 class="text-[#0A0E1A] font-black text-lg uppercase tracking-wider drop-shadow-sm">Earn Bonus
-                        </h3>
-                        <span class="text-[#0A0E1A] text-[10px]">★</span>
-                    </div>
-
-                    <!-- Middle Text: 1 Lakh -->
-                    <h2 class="text-[#0A0E1A] font-black text-4xl tracking-tighter drop-shadow-sm">
-                        <span class="text-2xl align-top">₹</span>1 Lakh
-                    </h2>
-                </div>
-
-                <!-- Decorative elements (Subtle dark accents) -->
-                <div class="absolute -bottom-10 -left-10 w-24 h-24 bg-white/30 rounded-full blur-2xl"></div>
-                <div class="absolute -top-10 -right-10 w-24 h-24 bg-white/30 rounded-full blur-2xl"></div>
+        <section class="px-4 mt-2 mb-4 reveal flex flex-col items-center justify-center">
+            <img src="./50k text gold.png" alt="₹50,000" class="h-28 md:h-36 object-contain drop-shadow-2xl" />
+            <div id="earnBonusText" class="flex items-center gap-2 mt-2">
+                <span class="text-white/70 text-[10px]">★</span>
+                <h3 class="text-white font-black text-lg uppercase tracking-wider drop-shadow-sm">Earn Extra Bonus</h3>
+                <span class="text-white/70 text-[10px]">★</span>
             </div>
         </section>
         <section class="px-6 py-8 text-center">
@@ -401,106 +388,13 @@
                 Get extra cash bonus on every level
             </p>
         </section>
-        <section class="px-4 py-6">
-            <div id="tabs-container"
-                class="flex h-12 items-center justify-center rounded-xl bg-navy-card p-1 gap-1 border border-white/5 reveal blur-md pointer-events-none transition-all duration-700">
-                <button id="btn-cards"
-                    class="flex-1 flex h-full items-center justify-center rounded-lg bg-accent-gold text-navy-dark text-sm font-bold transition-all shadow-md">
-                    Credit Cards
-                </button>
-                <button id="btn-loans"
-                    class="flex-1 flex h-full items-center justify-center rounded-lg text-gray-400 text-sm font-bold hover:bg-white/5 transition-all">
-                    Loans
-                </button>
-            </div>
+        <section class="px-4 py-2">
+            <!-- Tabs Removed -->
         </section>
         <section class="px-4">
-            <div id="content-cards"
-                class="bg-navy-card rounded-3xl shadow-xl border-2 border-accent-gold/20 overflow-hidden reveal blur-md pointer-events-none transition-all duration-700">
-                <div class="grid grid-cols-12 bg-white/5 py-4 px-5 border-b border-white/10">
-                    <div class="col-span-3 text-sm font-black uppercase tracking-widest text-accent-gold">Level</div>
-                    <div class="col-span-4 text-sm font-black uppercase tracking-widest text-accent-gold text-center">
-                        Cards</div>
-                    <div class="col-span-5 text-sm font-black uppercase tracking-widest text-accent-gold text-right">
-                        Bonus</div>
-                </div>
-                <!-- ... content omitted for brevity in replace call, checking target content ... -->
-                <div class="divide-y divide-white/5">
-                    <div class="grid grid-cols-12 items-center py-3 px-5">
-                        <div class="col-span-3">
-                            <div
-                                class="flex items-center justify-center size-10 rounded-full border-2 border-accent-gold text-white font-black text-sm">
-                                1
-                            </div>
-                        </div>
-                        <div class="col-span-4 text-center">
-                            <span class="text-white font-black text-2xl tracking-tighter">15</span>
-                        </div>
-                        <div class="col-span-5 text-right">
-                            <span class="text-accent-gold font-black text-2xl">₹2,500</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-12 items-center py-3 px-5">
-                        <div class="col-span-3">
-                            <div
-                                class="flex items-center justify-center size-10 rounded-full border-2 border-accent-gold text-white font-black text-sm">
-                                2
-                            </div>
-                        </div>
-                        <div class="col-span-4 text-center">
-                            <span class="text-white font-black text-2xl tracking-tighter">25</span>
-                        </div>
-                        <div class="col-span-5 text-right">
-                            <span class="text-accent-gold font-black text-2xl">₹5,000</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-12 items-center py-3 px-5">
-                        <div class="col-span-3">
-                            <div
-                                class="flex items-center justify-center size-10 rounded-full border-2 border-accent-gold text-white font-black text-sm">
-                                3
-                            </div>
-                        </div>
-                        <div class="col-span-4 text-center">
-                            <span class="text-white font-black text-2xl tracking-tighter">50</span>
-                        </div>
-                        <div class="col-span-5 text-right">
-                            <span class="text-accent-gold font-black text-2xl">₹12,000</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-12 items-center py-3 px-5">
-                        <div class="col-span-3">
-                            <div
-                                class="flex items-center justify-center size-10 rounded-full border-2 border-accent-gold text-white font-black text-sm">
-                                4
-                            </div>
-                        </div>
-                        <div class="col-span-4 text-center">
-                            <span class="text-white font-black text-2xl tracking-tighter">100</span>
-                        </div>
-                        <div class="col-span-5 text-right">
-                            <span class="text-accent-gold font-black text-2xl">₹30,000</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-12 items-center py-3 px-5">
-                        <div class="col-span-3">
-                            <div
-                                class="flex items-center justify-center size-10 rounded-full border-2 border-accent-gold text-white font-black text-sm">
-                                5
-                            </div>
-                        </div>
-                        <div class="col-span-4 text-center">
-                            <span class="text-white font-black text-2xl tracking-tighter">150</span>
-                        </div>
-                        <div class="col-span-5 text-right">
-                            <span class="text-accent-gold font-black text-2xl">₹50,000</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
             <div id="content-loans"
-                class="bg-navy-card rounded-3xl shadow-xl border-2 border-accent-gold/20 overflow-hidden hidden reveal blur-md pointer-events-none transition-all duration-700">
+                class="bg-navy-card rounded-3xl shadow-xl border-2 border-accent-gold/20 overflow-hidden reveal transition-all duration-700">
                 <div class="grid grid-cols-12 bg-white/5 py-4 px-5 border-b border-white/10">
                     <div class="col-span-3 text-sm font-black uppercase tracking-widest text-accent-gold">Level</div>
                     <div class="col-span-4 text-sm font-black uppercase tracking-widest text-accent-gold text-center">
@@ -652,29 +546,20 @@
             </section>
             <section class="mt-8 px-4">
                 <div id="bonus-section"
-                    class="bg-navy-card rounded-3xl p-8 shadow-xl border-2 border-accent-gold/20 reveal blur-md pointer-events-none transition-all duration-700">
+                    class="bg-navy-card rounded-3xl p-8 shadow-xl border-2 border-accent-gold/20 reveal transition-all duration-700">
                     <div class="text-center mb-6">
                         <p class="text-gray-500 text-xs font-bold uppercase tracking-widest mb-1">Estimated Total Bonus
                         </p>
                         <h2 class="text-4xl font-black text-accent-gold" id="total-bonus">₹6,500</h2>
                     </div>
-                    <div class="space-y-8">
-                        <div class="space-y-4">
+                    <div class="space-y-8 mt-4">
+                        <div class="space-y-6">
                             <div class="flex justify-between items-center">
-                                <label class="text-sm font-bold text-gray-300">Credit Cards</label>
-                                <span class="text-accent-gold font-black" id="cards-val">25</span>
-                            </div>
-                            <input id="range-cards"
-                                class="w-full h-2 bg-navy-dark border border-white/10 rounded-lg appearance-none cursor-pointer accent-accent-gold"
-                                max="150" min="0" type="range" value="25" />
-                        </div>
-                        <div class="space-y-4">
-                            <div class="flex justify-between items-center">
-                                <label class="text-sm font-bold text-gray-300">Loan Amount</label>
-                                <span class="text-accent-gold font-black" id="loans-val">₹8.00 L</span>
+                                <label class="text-base font-bold text-gray-300">Loan Amount</label>
+                                <span class="text-accent-gold font-black text-xl" id="loans-val">₹8.00 L</span>
                             </div>
                             <input id="range-loans"
-                                class="w-full h-2 bg-navy-dark border border-white/10 rounded-lg appearance-none cursor-pointer accent-accent-gold"
+                                class="w-full h-4 bg-navy-dark border border-white/10 rounded-full appearance-none cursor-pointer accent-accent-gold slider-thumb-large"
                                 max="10000000" min="0" step="100000" type="range" value="800000" />
                         </div>
                     </div>
@@ -684,17 +569,17 @@
             <!-- Important Dates Timeline -->
             <section class="mt-8 px-4 reveal">
                 <h3 class="text-white text-xl font-black mb-1">Important Dates</h3>
-                <p class="text-gray-400 text-xs mb-8">Bharat Bonus Fest Timeline</p>
+                <p class="text-gray-400 text-xs mb-8">Maha Loan Utsav Timeline</p>
 
                 <div class="relative pl-0">
                     <!-- Vertical Line -->
                     <div class="timeline-line opacity-30"></div>
                     <div class="timeline-line blur-[0.5px] opacity-40"></div>
 
-                    <!-- Item 1: 19 Jan 2026 -->
-                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-01-19">
+                    <!-- Item 1: 15 May 2026 -->
+                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-05-15">
                         <div class="w-14 text-right pt-2 shrink-0">
-                            <div class="text-white font-black text-sm leading-none mb-0.5">19 Jan</div>
+                            <div class="text-white font-black text-sm leading-none mb-0.5">15 May</div>
                             <div class="text-gray-500 font-bold text-[10px]">2026</div>
                         </div>
                         <div class="relative flex justify-center w-8 shrink-0">
@@ -706,15 +591,15 @@
                         <div
                             class="milestone-card flex-1 bg-navy-card border rounded-2xl p-4 shadow-lg -mt-1 transition-all duration-300">
                             <h4 class="text-white font-black text-sm mb-1">Offer Start</h4>
-                            <p class="text-gray-400 text-[11px] leading-relaxed font-medium">The Bharat Bonus Fest
+                            <p class="text-gray-400 text-[11px] leading-relaxed font-medium">The Maha Loan Utsav
                                 officially begins. Start referring to earn extra.</p>
                         </div>
                     </div>
 
-                    <!-- Item 2: 19 Feb 2026 -->
-                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-02-19">
+                    <!-- Item 2: 15 Jun 2026 -->
+                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-06-15">
                         <div class="w-14 text-right pt-2 shrink-0">
-                            <div class="text-white font-black text-sm leading-none mb-0.5">19 Feb</div>
+                            <div class="text-white font-black text-sm leading-none mb-0.5">15 Jun</div>
                             <div class="text-gray-500 font-bold text-[10px]">2026</div>
                         </div>
                         <div class="relative flex justify-center w-8 shrink-0">
@@ -728,14 +613,14 @@
                             <h4 class="text-white font-black text-sm mb-1">Offer End</h4>
                             <p class="text-gray-400 text-[11px] leading-relaxed font-medium">Last day to submit new
                                 leads
-                                for the current festival bonus cycle.</p>
+                                for the current Maha Loan Utsav bonus cycle.</p>
                         </div>
                     </div>
 
-                    <!-- Item 3: 01 Mar 2026 -->
-                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-03-01">
+                    <!-- Item 3: 23 Jun 2026 -->
+                    <div class="flex gap-4 items-center mb-6 relative z-10" data-milestone-date="2026-06-23">
                         <div class="w-14 text-right pt-2 shrink-0">
-                            <div class="text-white font-black text-sm leading-none mb-0.5">01 Mar</div>
+                            <div class="text-white font-black text-sm leading-none mb-0.5">23 Jun</div>
                             <div class="text-gray-500 font-bold text-[10px]">2026</div>
                         </div>
                         <div class="relative flex justify-center w-8 shrink-0">
@@ -753,10 +638,10 @@
                         </div>
                     </div>
 
-                    <!-- Item 4: 15 Mar 2026 -->
-                    <div class="flex gap-4 items-center mb-2 relative z-10" data-milestone-date="2026-03-15">
+                    <!-- Item 4: 01 Jul 2026 -->
+                    <div class="flex gap-4 items-center mb-2 relative z-10" data-milestone-date="2026-07-01">
                         <div class="w-14 text-right pt-2 shrink-0">
-                            <div class="text-white font-black text-sm leading-none mb-0.5">15 Mar</div>
+                            <div class="text-white font-black text-sm leading-none mb-0.5">01 Jul</div>
                             <div class="text-gray-500 font-bold text-[10px]">2026</div>
                         </div>
                         <div class="relative flex justify-center w-8 shrink-0">
@@ -768,7 +653,7 @@
                         <div
                             class="milestone-card flex-1 bg-navy-card border rounded-2xl p-4 shadow-lg -mt-1 transition-all duration-300">
                             <h4 class="text-white font-black text-sm mb-1">Receive Bonus on</h4>
-                            <p class="text-gray-400 text-[11px] leading-relaxed font-medium">Festival bonus will be
+                            <p class="text-gray-400 text-[11px] leading-relaxed font-medium">Bonus will be
                                 credited
                                 to your wallet for all eligible leads.</p>
                         </div>
@@ -813,25 +698,19 @@
                             <span class="material-symbols-outlined text-accent-gold rotate-icon">expand_more</span>
                         </div>
                         <div class="faq-answer text-gray-400 text-sm mt-0 px-1 leading-relaxed">
-                            <p class="pt-2 mb-2">All credit card sales personal loan product leads, excluding the below:
+                            <p class="pt-2 mb-2">All personal loan product leads, excluding the below:
                             </p>
 
                             <p class="font-bold text-gray-300 mt-2 mb-1">Loans Excluded:</p>
                             <ul class="list-disc pl-5 space-y-1 mb-3">
-                                <li>Loan 112</li>
                                 <li>Bharat loan</li>
                                 <li>Salary4sure</li>
                                 <li>FundoBaba</li>
                                 <li>Tejasloan</li>
                                 <li>Paisapop</li>
-                            </ul>
-
-                            <p class="font-bold text-gray-300 mt-2 mb-1">Credit Cards Excluded:</p>
-                            <ul class="list-disc pl-5 space-y-1">
-                                <li>Idfc first wow credit card</li>
-                                <li>Tata Neu credit card</li>
-                                <li>Zet credit card</li>
-                                <li>Bajaj Insta EMI card</li>
+                                <li>HDFC Insta Jumbo</li>
+                                <li>Kredito24</li>
+                                <li>PapaPay</li>
                             </ul>
                         </div>
                     </div>
@@ -848,7 +727,7 @@
                         <div class="faq-answer text-gray-400 text-sm mt-0 px-1 leading-relaxed">
                             <p class="pt-2">No, you will only get the additional payout for the level you achieve. For
                                 example:
-                                Credit card Level 5 -> 150 -> ₹50,000</p>
+                                If you achieve Level 6 -> ₹1 Crore -> ₹50,000</p>
                         </div>
                     </div>
                 </div>
@@ -857,41 +736,6 @@
 
 
     <script data-cfasync="false">
-        // Tab Switching
-        function switchTab(tab) {
-            const btnCards = document.getElementById('btn-cards');
-            const btnLoans = document.getElementById('btn-loans');
-            const contentCards = document.getElementById('content-cards');
-            const contentLoans = document.getElementById('content-loans');
-
-            if (tab === 'cards') {
-                btnCards.classList.add('bg-accent-gold', 'text-navy-dark', 'shadow-md');
-                btnCards.classList.remove('text-gray-400', 'hover:bg-white/5');
-
-                btnLoans.classList.remove('bg-accent-gold', 'text-navy-dark', 'shadow-md');
-                btnLoans.classList.add('text-gray-400', 'hover:bg-white/5');
-
-                contentCards.classList.remove('hidden');
-                contentLoans.classList.add('hidden');
-
-                // Switch Brands
-                renderBrands('cards');
-            } else {
-                console.log('Switching to loans');
-                btnLoans.classList.add('bg-accent-gold', 'text-navy-dark', 'shadow-md');
-                btnLoans.classList.remove('text-gray-400', 'hover:bg-white/5');
-
-                btnCards.classList.remove('bg-accent-gold', 'text-navy-dark', 'shadow-md');
-                btnCards.classList.add('text-gray-400', 'hover:bg-white/5');
-
-                contentLoans.classList.remove('hidden');
-                contentCards.classList.add('hidden');
-
-                // Switch Brands
-                renderBrands('loans');
-            }
-        }
-
         // Brand Data
         const brandData = {
             cards: [
@@ -917,7 +761,14 @@
                 { name: 'Hero', src: 'BBF_bank_logos/supported_loan_logo/Hero fincorp .webp' },
                 { name: 'InCred', src: 'BBF_bank_logos/supported_loan_logo/InCred Finance.jpeg' },
                 { name: 'Poonawalla', src: 'BBF_bank_logos/supported_loan_logo/Poonawall Fincorp.jpeg' },
-                { name: 'Ram', src: 'BBF_bank_logos/supported_loan_logo/Ram Fincorp.jpeg' }
+                { name: 'Ram Fincorp', src: 'BBF_bank_logos/supported_loan_logo/Ram Fincorp.jpeg' },
+                { name: 'Tata Neu', src: 'BBF_bank_logos/supported_loan_logo/Tata Neu.png' },
+                { name: 'Bajaj Finserv', src: 'BBF_bank_logos/supported_loan_logo/Bajaj Finserv.png' },
+                { name: 'Abhi Loans', src: 'BBF_bank_logos/supported_loan_logo/Abhi Loans.png' },
+                { name: 'Cashvia', src: 'BBF_bank_logos/supported_loan_logo/Cashvia.png' },
+                { name: 'My Money Bazar', src: 'BBF_bank_logos/supported_loan_logo/My Money Bazar.png' },
+                { name: 'Cash 24x7', src: 'BBF_bank_logos/supported_loan_logo/Cash 24x7.png' },
+                { name: 'B4Salary', src: 'BBF_bank_logos/supported_loan_logo/B4 Salary.png' }
             ]
         };
 
@@ -941,28 +792,56 @@
         }
 
         // Initialize Brands
-        window.addEventListener('load', () => renderBrands('cards'));
+        window.addEventListener('load', () => {
+            renderBrands('loans');
+            startBrandAutoscroll();
+        });
+
+        // Autoscroll for Brand Data
+        function startBrandAutoscroll() {
+            const container = document.getElementById('brand-container');
+            if (!container) return;
+            let scrollSpeed = 0.9;
+            let scrollPos = 0;
+            let isPaused = false;
+
+            container.addEventListener('touchstart', () => isPaused = true);
+            container.addEventListener('touchend', () => {
+                isPaused = false;
+                scrollPos = container.scrollLeft;
+            });
+            container.addEventListener('mouseenter', () => isPaused = true);
+            container.addEventListener('mouseleave', () => {
+                isPaused = false;
+                scrollPos = container.scrollLeft;
+            });
+
+            function step() {
+                if (!isPaused) {
+                    scrollPos += scrollSpeed;
+                    container.scrollLeft = scrollPos;
+
+                    if (container.scrollLeft >= (container.scrollWidth - container.clientWidth - 1)) {
+                        scrollPos = 0;
+                        container.scrollLeft = 0;
+                    }
+                } else {
+                    scrollPos = container.scrollLeft;
+                }
+                requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+        }
 
         // Calculator Logic
         function updateCalculator() {
-            const cardsInput = document.getElementById('range-cards');
             const loansInput = document.getElementById('range-loans');
-            const cardsVal = document.getElementById('cards-val');
             const loansVal = document.getElementById('loans-val');
             const totalBonus = document.getElementById('total-bonus');
 
-            const numCards = parseInt(cardsInput.value);
             const amtLoans = parseInt(loansInput.value);
 
-            cardsVal.textContent = numCards;
             loansVal.textContent = formatCurrency(amtLoans);
-
-            let cardBonus = 0;
-            if (numCards >= 150) cardBonus = 50000;
-            else if (numCards >= 100) cardBonus = 30000;
-            else if (numCards >= 50) cardBonus = 12000;
-            else if (numCards >= 25) cardBonus = 5000;
-            else if (numCards >= 15) cardBonus = 2500;
 
             let loanBonus = 0;
             if (amtLoans >= 10000000) loanBonus = 50000;
@@ -972,7 +851,7 @@
             else if (amtLoans >= 1000000) loanBonus = 3500;
             else if (amtLoans >= 500000) loanBonus = 1500;
 
-            totalBonus.textContent = '₹' + (cardBonus + loanBonus).toLocaleString('en-IN');
+            totalBonus.textContent = '₹' + loanBonus.toLocaleString('en-IN');
         }
 
         function formatCurrency(value) {
@@ -1203,11 +1082,10 @@
 
             // Slider animation on scroll into view
             function initSliderAnimation() {
-                const rangeCards = document.getElementById('range-cards');
                 const rangeLoans = document.getElementById('range-loans');
                 const bonusSection = document.getElementById('bonus-section');
 
-                if (!rangeCards || !rangeLoans || !bonusSection) {
+                if (!rangeLoans || !bonusSection) {
                     console.log('Slider animation: Elements not found');
                     return;
                 }
@@ -1231,20 +1109,18 @@
                             console.log('Starting slider animation...');
 
                             // Store original values
-                            const originalCardValue = 25;
                             const originalLoanValue = 800000;
 
                             // Target positions within 10%-90% range
                             const targetSequence = [
-                                { cards: 45, loans: 2500000 },
-                                { cards: 85, loans: 5000000 },
-                                { cards: 60, loans: 3500000 },
-                                { cards: 110, loans: 7000000 },
-                                { cards: originalCardValue, loans: originalLoanValue }
+                                { loans: 2500000 },
+                                { loans: 5000000 },
+                                { loans: 3500000 },
+                                { loans: 7000000 },
+                                { loans: originalLoanValue }
                             ];
 
                             let currentStep = 0;
-                            let currentCards = originalCardValue;
                             let currentLoans = originalLoanValue;
 
                             // Smooth animation function
@@ -1257,7 +1133,6 @@
                                 const target = targetSequence[currentStep];
                                 const duration = 250; // ms per transition (faster)
                                 const startTime = performance.now();
-                                const startCards = currentCards;
                                 const startLoans = currentLoans;
 
                                 function step(timestamp) {
@@ -1270,11 +1145,9 @@
                                         : 1 - Math.pow(-2 * progress + 2, 2) / 2;
 
                                     // Interpolate values
-                                    currentCards = Math.round(startCards + (target.cards - startCards) * eased);
                                     currentLoans = Math.round(startLoans + (target.loans - startLoans) * eased);
 
                                     // Update sliders
-                                    rangeCards.value = currentCards;
                                     rangeLoans.value = currentLoans;
                                     updateCalculator();
 
@@ -1350,58 +1223,8 @@
             }
 
             // Handle tap/click
-            function handleTap() {
-                if (hasBeenTapped) return;
-                hasBeenTapped = true;
+            // Tap handler removed as content is now unlocked by default
 
-                const textElement = document.getElementById('earnBonusText');
-                const instructionElement = document.getElementById('tapInstruction');
-
-                // Fade background to transparent and reveal text
-                if (bgElement) {
-                    bgElement.style.transition = 'opacity 0.5s ease-out';
-                    bgElement.style.opacity = '0';
-                }
-
-                if (instructionElement) {
-                    instructionElement.style.opacity = '0'; // Hide instruction
-                }
-
-                if (textElement) {
-                    textElement.style.opacity = '1';
-                }
-
-                // Unlock Bonus Sections (Remove blur & enable interaction)
-                const bonusSection = document.getElementById('bonus-section');
-                const tabsContainer = document.getElementById('tabs-container');
-                const contentCards = document.getElementById('content-cards');
-                const contentLoans = document.getElementById('content-loans'); // might be hidden, but we remove blur anyway
-
-                [bonusSection, tabsContainer, contentCards, contentLoans].forEach(el => {
-                    if (el) {
-                        el.classList.remove('blur-md', 'pointer-events-none');
-                    }
-                });
-
-                // Trigger basic cannon burst
-                createBasicCannonBurst();
-
-                // Vibrate if supported
-                if (navigator.vibrate) {
-                    navigator.vibrate(200); // Heavy impact vibration
-                }
-
-                // Only allow re-triggering confetti, but don't hide text again
-                setTimeout(() => {
-                    hasBeenTapped = false;
-                }, 3000);
-            }
-
-            // Add click listener to trigger container
-            if (triggerContainer) {
-                triggerContainer.style.cursor = 'pointer';
-                triggerContainer.addEventListener('click', handleTap);
-            }
 
             function animate() {
                 ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -1429,12 +1252,9 @@
         // ATTACH EVENT LISTENERS (Cloudflare Rocket Loader Fix)
         // We use addEventListener instead of inline onclick/oninput to bypass Rocket Loader overrides
         document.addEventListener('DOMContentLoaded', () => {
-            // Main Tabs
-            document.getElementById('btn-cards')?.addEventListener('click', () => switchTab('cards'));
-            document.getElementById('btn-loans')?.addEventListener('click', () => switchTab('loans'));
+            // Main Tabs Removed
 
             // Calculator
-            document.getElementById('range-cards')?.addEventListener('input', updateCalculator);
             document.getElementById('range-loans')?.addEventListener('input', updateCalculator);
 
             // FAQ Toggles
@@ -1446,8 +1266,6 @@
             document.getElementById('btn-open-progress')?.addEventListener('click', openProgressSheet);
             document.getElementById('progress-overlay')?.addEventListener('click', closeProgressSheet);
             document.getElementById('btn-close-progress')?.addEventListener('click', closeProgressSheet);
-            document.getElementById('prog-tab-card')?.addEventListener('click', () => switchProgressTab('cards'));
-            document.getElementById('prog-tab-loan')?.addEventListener('click', () => switchProgressTab('loans'));
         });
 
     </script>
@@ -1460,9 +1278,9 @@
     <div id="progress-overlay"
         class="fixed inset-0 bg-black/80 z-[60] hidden opacity-0 transition-opacity duration-300"></div>
     <div id="progress-sheet"
-        class="fixed bottom-0 left-0 right-0 z-[70] bg-navy-card rounded-t-3xl transform translate-y-full transition-transform duration-300 max-w-md mx-auto border-t border-white/10 shadow-2xl pb-6">
+        class="fixed bottom-0 left-0 right-0 z-[70] bg-navy-card rounded-t-3xl transform translate-y-full transition-transform duration-300 max-w-md mx-auto border-t border-white/10 shadow-2xl pb-6 max-h-[480px] flex flex-col">
         <!-- Header -->
-        <div class="flex justify-between items-center p-6 border-b border-white/5">
+        <div class="flex justify-between items-center p-4 border-b border-white/5 shrink-0">
             <h3 class="text-xl font-black text-white tracking-tight">Your Progress</h3>
             <button id="btn-close-progress" class="text-gray-400 hover:text-white transition-colors">
                 <span class="material-symbols-outlined font-bold">close</span>
@@ -1470,49 +1288,59 @@
         </div>
 
         <!-- Content -->
-        <div class="p-6 space-y-6">
-            <!-- Tabs -->
-            <div class="flex p-1 bg-navy-dark rounded-xl border border-white/5">
-                <button id="prog-tab-card"
-                    class="flex-1 py-3 rounded-lg text-sm font-bold bg-accent-gold text-navy-dark shadow-sm transition-all uppercase tracking-wide">Credit
-                    Card</button>
-                <button id="prog-tab-loan"
-                    class="flex-1 py-3 rounded-lg text-sm font-bold text-gray-400 hover:bg-white/5 transition-all uppercase tracking-wide">Loans</button>
+        <div class="p-4 pb-18 space-y-3 overflow-y-auto">
+            <!-- Disbursed Amount -->
+            <div id="prog-disbursal-container"
+                class="bg-navy-dark p-4 rounded-2xl border border-accent-gold/20 shadow-lg relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-accent-gold text-base">account_balance</span>
+                        <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Total Disbursed Amount
+                        </div>
+                    </div>
+                    <div class="text-2xl font-black text-white tracking-tight drop-shadow-md" id="prog-disbursal">₹0
+                    </div>
+                </div>
             </div>
 
             <!-- Stats Grid -->
-            <div class="grid grid-cols-2 gap-4">
+            <div class="grid grid-cols-2 gap-3">
                 <!-- Leads Added -->
-                <div class="bg-navy-dark p-5 rounded-2xl border border-white/5 shadow-inner">
-                    <div class="mb-3">
-                        <span class="material-symbols-outlined text-accent-gold">group_add</span>
+                <div
+                    class="bg-navy-dark p-4 rounded-2xl border border-white/5 shadow-inner flex flex-col justify-center">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-accent-gold text-sm">group_add</span>
+                        <div class="text-[9px] font-bold text-gray-400 uppercase tracking-wider">Leads Added</div>
                     </div>
-                    <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1">Leads Added</div>
-                    <div class="text-3xl font-black text-white" id="prog-leads">0</div>
+                    <div class="text-xl font-black text-white" id="prog-leads">0</div>
                 </div>
 
                 <!-- Approved -->
-                <div class="bg-navy-dark p-5 rounded-2xl border border-white/5 shadow-inner">
-                    <div class="mb-3">
-                        <span class="material-symbols-outlined text-accent-gold">verified</span>
+                <div
+                    class="bg-navy-dark p-4 rounded-2xl border border-white/5 shadow-inner flex flex-col justify-center">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="material-symbols-outlined text-accent-gold text-sm">verified</span>
+                        <div class="text-[9px] font-bold text-gray-400 uppercase tracking-wider">Approved</div>
                     </div>
-                    <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1">Approved</div>
-                    <div class="text-3xl font-black text-white" id="prog-approved">0</div>
+                    <div class="text-xl font-black text-white" id="prog-approved">0</div>
                 </div>
             </div>
 
             <!-- Bonus Card -->
-            <div class="bg-navy-dark p-6 rounded-2xl border border-accent-gold/20 relative overflow-hidden shadow-lg">
+            <div class="bg-navy-dark p-4 rounded-2xl border border-accent-gold/20 relative overflow-hidden shadow-lg">
                 <div class="absolute right-[-20px] top-[-20px] opacity-5 pointer-events-none">
-                    <span class="material-symbols-outlined text-[140px] text-accent-gold">currency_rupee</span>
+                    <span class="material-symbols-outlined text-[100px] text-accent-gold">currency_rupee</span>
                 </div>
-                <div class="relative z-10">
-                    <div
-                        class="mb-4 size-14 bg-accent-gold/10 flex items-center justify-center rounded-full border-2 border-accent-gold/30">
-                        <span class="material-symbols-outlined text-accent-gold text-[32px]">stars</span>
+                <div class="relative z-10 flex items-center justify-between">
+                    <div>
+                        <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1">Estimated Bonus
+                        </div>
+                        <div class="text-3xl font-black text-accent-gold tracking-tight" id="prog-bonus">₹0</div>
                     </div>
-                    <div class="text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-1">Estimated Bonus</div>
-                    <div class="text-5xl font-black text-accent-gold tracking-tight" id="prog-bonus">₹0</div>
+                    <div
+                        class="size-10 bg-accent-gold/10 flex items-center justify-center rounded-full border-2 border-accent-gold/30 shrink-0">
+                        <span class="material-symbols-outlined text-accent-gold text-[20px]">stars</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1523,30 +1351,89 @@
         // Initialize with default values
         let progressData = {
             cards: { leads: 0, approved: 0, bonus: '₹0' },
-            loans: { leads: 0, approved: 0, bonus: '₹0' }
+            loans: { leads: 0, approved: 0, bonus: '₹0', disbursal: '₹0' }
         };
 
-        // Fetch progress data from dummy API - DISABLED for production to show defaults
+        // Fetch progress data from API
         async function fetchProgressData() {
-            // Keep default values of 0 and default name 'Banksathi Partner'
-            console.log('Using default progress data (0)');
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const uVal = urlParams.get('u');
 
-            // Update the display if sheet is already open
-            const currentTab = document.getElementById('prog-tab-card').classList.contains('bg-accent-gold') ? 'cards' : 'loans';
-            updateProgressDisplay(currentTab);
+                if (!uVal) {
+                    console.log('No "u" parameter found in URL, skipping API call.');
+                    return;
+                }
+
+                // Call API with hkg parameter from u
+                const apiUrl = `https://crm.banksathi.com/api/wc_user_auth?productCategory=personalLoan&hkg=${encodeURIComponent(uVal)}`;
+                const response = await fetch(apiUrl);
+
+                if (!response.ok) {
+                    throw new Error(`API call failed: ${response.status}`);
+                }
+
+                const apiData = await response.json();
+
+                // Check if 'advisor' key exists (API wraps data in 'advisor' object)
+                const dataRoot = apiData.advisor ? apiData.advisor : apiData;
+
+                // Update User Name if available
+                if (dataRoot.owner) {
+                    const userNameEl = document.getElementById('user-name');
+                    if (userNameEl) {
+                        userNameEl.textContent = dataRoot.owner;
+                    }
+                }
+
+                // Update Progress Data for Credit Cards
+                if (dataRoot.creditCardInfo) {
+                    progressData.cards.leads = dataRoot.creditCardInfo.totalCreditCardLead ?? 0;
+                    progressData.cards.approved = dataRoot.creditCardInfo.totalApprovedCreditCardLead ?? 0;
+                    // Using creditCardBonous as per prompt
+                    progressData.cards.bonus = '₹' + (dataRoot.creditCardInfo.creditCardBonous ?? 0).toLocaleString('en-IN');
+                }
+
+                // Update Progress Data for Loans
+                if (dataRoot.personalLoanInfo) {
+                    progressData.loans.leads = dataRoot.personalLoanInfo.totalPersonalLoanLead ?? 0;
+                    progressData.loans.approved = dataRoot.personalLoanInfo.totalPersonalLoanApprovedLead ?? 0;
+                    // Using creditCardBonous as per prompt (even though inside personalLoanInfo)
+                    progressData.loans.bonus = '₹' + (dataRoot.personalLoanInfo.creditCardBonous ?? 0).toLocaleString('en-IN');
+                    progressData.loans.disbursal = '₹' + (dataRoot.personalLoanInfo.totalDisbursedAmount ?? 0).toLocaleString('en-IN');
+                }
+
+                // Update the display to reflect new data
+                updateProgressDisplay();
+
+            } catch (error) {
+                console.error('Error fetching progress data:', error);
+                // Alert user if running locally, as CORS usually blocks file:// requests
+                if (window.location.protocol === 'file:') {
+                    alert('Unable to fetch data: Browser security (CORS) blocked the API request because you are opening the file directly. To see the data, please try running this using a local server (e.g., VS Code Live Server or "python3 -m http.server").');
+                }
+            }
         }
 
         // Helper function to update display
-        function updateProgressDisplay(tab) {
+        function updateProgressDisplay() {
             const leads = document.getElementById('prog-leads');
             const approved = document.getElementById('prog-approved');
             const bonus = document.getElementById('prog-bonus');
 
             if (leads && approved && bonus) {
-                const data = progressData[tab];
+                const data = progressData.loans;
                 leads.textContent = data.leads;
                 approved.textContent = data.approved;
                 bonus.textContent = data.bonus;
+
+                // Handle Disbursal display
+                const disbursalContainer = document.getElementById('prog-disbursal-container');
+                const disbursalValue = document.getElementById('prog-disbursal');
+
+                if (disbursalContainer && disbursalValue) {
+                    disbursalValue.textContent = data.disbursal;
+                }
             }
         }
 
@@ -1556,8 +1443,11 @@
         function openProgressSheet() {
             const overlay = document.getElementById('progress-overlay');
             const sheet = document.getElementById('progress-sheet');
+            const stickyCta = document.getElementById('sticky-cta-wrapper');
 
             overlay.classList.remove('hidden');
+            if (stickyCta) stickyCta.style.display = 'none';
+
             // small delay to allow display:block to apply before opacity transition
             setTimeout(() => {
                 overlay.classList.remove('opacity-0');
@@ -1568,39 +1458,36 @@
         function closeProgressSheet() {
             const overlay = document.getElementById('progress-overlay');
             const sheet = document.getElementById('progress-sheet');
+            const stickyCta = document.getElementById('sticky-cta-wrapper');
 
             overlay.classList.add('opacity-0');
             sheet.classList.add('translate-y-full');
 
             setTimeout(() => {
                 overlay.classList.add('hidden');
+                if (stickyCta) stickyCta.style.display = 'flex';
             }, 300);
         }
-
-        function switchProgressTab(tab) {
-            const btnCard = document.getElementById('prog-tab-card');
-            const btnLoan = document.getElementById('prog-tab-loan');
-
-            if (tab === 'cards') {
-                // Update UI
-                btnCard.classList.add('bg-accent-gold', 'text-navy-dark', 'shadow-sm');
-                btnCard.classList.remove('text-gray-400', 'hover:bg-white/5');
-
-                btnLoan.classList.remove('bg-accent-gold', 'text-navy-dark', 'shadow-sm');
-                btnLoan.classList.add('text-gray-400', 'hover:bg-white/5');
-            } else {
-                // Update UI
-                btnLoan.classList.add('bg-accent-gold', 'text-navy-dark', 'shadow-sm');
-                btnLoan.classList.remove('text-gray-400', 'hover:bg-white/5');
-
-                btnCard.classList.remove('bg-accent-gold', 'text-navy-dark', 'shadow-sm');
-                btnCard.classList.add('text-gray-400', 'hover:bg-white/5');
-            }
-
-            // Update data display using helper function
-            updateProgressDisplay(tab);
-        }
     </script>
+
+
+    <!-- Sticky Add Leads CTA -->
+    <!-- Sticky Add Leads CTA -->
+    <div id="sticky-cta-wrapper"
+        style="position: fixed; bottom: 0; left: 0; right: 0; z-index: 9999; display: flex; justify-content: center; pointer-events: none; padding: 16px; background: linear-gradient(to top, rgba(10,14,26, 0.9) 0%, transparent 100%);">
+        <a href="https://cutt.ly/QtznO1XM" target="_blank"
+            style="pointer-events: auto; background: #22c55e; box-shadow: 0 0 25px rgba(34, 197, 94, 0.5); width: 90%; max-width: 28rem;"
+            class="relative flex items-center justify-center gap-2 text-white font-black text-lg py-5 rounded-full border border-white/20 transition-all duration-300 animate-pulse-scale group overflow-hidden hover:scale-[1.02]">
+
+            <!-- Continuous Shimmer Overlay -->
+            <div class="absolute inset-0 w-full animate-shimmer"
+                style="background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);">
+            </div>
+
+            <span class="material-symbols-outlined text-[28px] font-black relative z-10">add_circle</span>
+            <span class="tracking-widest uppercase relative z-10">Add Leads</span>
+        </a>
+    </div>
 
     <!-- Back to Top Button -->
     <!--div id="back-to-top"
